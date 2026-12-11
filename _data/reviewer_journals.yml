@@ -6,6 +6,16 @@ year: 2025
 release_year: 2026
 checked_on: "2026-11-12"
 journals:
+  - name: "Quantum Machine Intelligence"
+    impact_factor: 4.6
+    source: "https://link.springer.com/journal/42484"
+    checked_on: "2026-12-11"
+
+  - name: "The Open Dentistry Journal"
+    impact_factor: 0.9
+    source: "https://opendentistryjournal.com/"
+    checked_on: "2026-12-02"
+
   - name: "Knowledge and Information Systems"
     impact_factor: 3.6
     source: "https://link.springer.com/journal/10115"
