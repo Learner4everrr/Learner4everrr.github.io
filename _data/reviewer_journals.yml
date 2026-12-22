@@ -6,6 +6,11 @@ year: 2025
 release_year: 2026
 checked_on: "2026-11-12"
 journals:
+  - name: "BMC Bioinformatics"
+    impact_factor: 4.4
+    source: "https://link.springer.com/journal/12859"
+    checked_on: "2026-12-16"
+
   - name: "Quantum Machine Intelligence"
     impact_factor: 4.6
     source: "https://link.springer.com/journal/42484"
