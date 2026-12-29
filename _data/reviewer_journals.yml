@@ -6,6 +6,25 @@ year: 2025
 release_year: 2026
 checked_on: "2026-11-12"
 journals:
+  - name: "English for Specific Purposes"
+    impact_factor: 3.0
+    source: "https://shop.elsevier.com/journals/english-for-specific-purposes/0889-4906"
+
+  - name: "Neural Networks"
+    impact_factor: 7.2
+    source: "https://www.sciencedirect.com/journal/neural-networks"
+    note: "2025 JIF corroborated by https://dizin.docent.com.tr/en/dergiler/08936080."
+
+  - name: "Health Informatics Journal"
+    impact_factor: 2.2
+    source: "https://services.sagepub.com/journal/health-informatics-journal/"
+    note: "2025 JIF corroborated by https://dizin.docent.com.tr/en/dergiler/14604582."
+
+  - name: "Next Research"
+    impact_factor: null
+    source: "https://www.sciencedirect.com/journal/next-research"
+    note: "No official JIF verified."
+
   - name: "BMC Bioinformatics"
     impact_factor: 4.4
     source: "https://link.springer.com/journal/12859"
