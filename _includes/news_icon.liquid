@@ -1,0 +1,19 @@
+{%- assign news_text = include.item.title | append: ' ' | append: include.item.content | strip_html | downcase -%}
+{%- assign news_icon = site.data.news_icons | last -%}
+{%- assign icon_found = false -%}
+{%- for icon in site.data.news_icons -%}
+  {%- if include.item.news_type == icon.type -%}
+    {%- assign news_icon = icon -%}
+    {%- break -%}
+  {%- elsif include.item.news_type == nil -%}
+    {%- for keyword in icon.keywords -%}
+      {%- if news_text contains keyword -%}
+        {%- assign news_icon = icon -%}
+        {%- assign icon_found = true -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if icon_found -%}{%- break -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+<span class="news-icon" role="img" aria-label="{{ news_icon.label }}" title="{{ news_icon.label }}">{{ news_icon.emoji }}</span>

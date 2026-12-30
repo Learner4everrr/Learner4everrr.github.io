@@ -8,6 +8,7 @@ on:
     paths:
       - "assets/**"
       - "_sass/**"
+      - "_data/news_icons.json"
       - "_scripts/**"
       - "_plugins/**"
       - "**.bib"
@@ -38,6 +39,7 @@ on:
     paths:
       - "assets/**"
       - "_sass/**"
+      - "_data/news_icons.json"
       - "_scripts/**"
       - "_plugins/**"
       - "**.bib"

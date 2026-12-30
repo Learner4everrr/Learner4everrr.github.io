@@ -4,8 +4,10 @@ layout: default
 <div class="post">
 
   <article>
+    {% assign profile_sections = content | split: '<!-- profile-intro-end -->' %}
+    <div class="profile-overview">
     {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+      <div class="profile">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% if page.profile.image_circular %}
@@ -39,20 +41,20 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">
+    <div class="profile-summary">
     <header class="post-header">
-    <br>
-    <br>
     <h1 class="post-title">
         <span class="font-weight-bold">{{ site.first_name }}  {{ site.last_name }} </span>
     </h1>
-    <h1 class="post-title">
-        <span class="font-weight">({{ site.cn_name }})</span>
+    <h1 class="post-title profile-name-cn" lang="zh-CN">
+        <span>({{ site.cn_name }})</span>
     </h1>
       <p class="desc">{{ page.subtitle }}</p>
     </header>
-    {{ content }}
+    {{ profile_sections[0] }}
     </div>
+    </div>
+    {{ profile_sections[1] }}
 
     <!-- News -->
     {% if page.news and site.announcements.enabled %}

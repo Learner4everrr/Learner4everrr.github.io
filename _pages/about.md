@@ -2,14 +2,14 @@
 layout: about
 title: about
 permalink: /
-subtitle: <strong>Ph.D. candidate</strong> in <a href='https://cse.umn.edu/ece'>Electrical and Computer Engineering</a> at the <a href='https://twin-cities.umn.edu/'>University of Minnesota, Twin Cities</a> <br> <em>Creative, Curious, Honest, Passionate</em>
+subtitle: <strong>AI scientist</strong> @ Zoom Healthcare Team <br> <strong>Ph.D. candidate</strong> in <a href='https://cse.umn.edu/ece'>Electrical and Computer Engineering</a> at the <a href='https://twin-cities.umn.edu/'>University of Minnesota, Twin Cities</a> <br> <i class='fa-solid fa-award' aria-hidden='true'></i> <a href='https://cse.umn.edu/ece/feature-stories/spotlight-doctoral-dissertation-fellow-zaifu-zhan'>2026–2027 Doctoral Dissertation Fellowship (DDF)</a>
 
 profile:
   align: left
   image: ZZF.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p class="email-contact"><span id="email">zhan8023[at]umn[dot]edu</span>
+    <p class="email-contact"><span id="email">zaifushiwo[at]gmail[dot]com</span>
       <button type="button" class="email-copy" onclick="copyEmail(this)" title="Copy email address" aria-label="Copy email address">
         <svg class="copy-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="8" y="3" width="13" height="16" rx="2.5"></rect>
@@ -24,12 +24,12 @@ profile:
         const status = button.parentElement.querySelector('.email-copy-status');
         button.disabled = true;
         try {
-          await navigator.clipboard.writeText('zhan8023@umn.edu');
+          await navigator.clipboard.writeText('zaifushiwo@gmail.com');
           button.querySelector('.copy-icon').setAttribute('hidden', '');
           button.querySelector('.copied-icon').removeAttribute('hidden');
           status.textContent = 'Copied!';
         } catch (err) {
-          status.textContent = 'Copy failed. Email: zhan8023@umn.edu';
+          status.textContent = 'Copy failed. Email: zaifushiwo@gmail.com';
         }
         setTimeout(() => {
           button.querySelector('.copy-icon').removeAttribute('hidden');
@@ -46,9 +46,21 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-<strong>Welcome!</strong>
-I am currently pursuing a Ph.D. in Electrical and Computer Engineering at the University of Minnesota, Twin Cities, with an anticipated completion in 2026. Prior to this, I earned a Master of Engineering in Electrical Engineering from <a href='https://www.tsinghua.edu.cn/en/'>Tsinghua University</a> in 2021 and a Bachelor of Science in Electrical Engineering from <a href='http://en.njtu.edu.cn/'>Beijing Jiaotong University</a> in 2018.
-Currently, I am fortunately advised by <a href='https://med.umn.edu/bio/rui-zhang'>Prof.Zhang</a> at the <a href='https://ruizhang.umn.edu/'>Zhang Research Group</a>.
+<div class="profile-intro">
+  <p style="margin-bottom: 0;"><strong>My recent experience:</strong></p>
+  <ul style="display: flow-root; padding-left: 2.5rem;">
+    <li><strong>Dec 2026–present:</strong> AI Scientist, Zoom.</li>
+    <li><strong>Summer 2026:</strong> AI Research Intern, Zoom.</li>
+    <li><strong>Summer 2025:</strong> AI Research Intern, Atlassian.</li>
+    <li><strong>2021–2026:</strong> Ph.D. in Electrical Engineering, University of Minnesota.
+      <span style="display: block; margin-left: 1rem;">Advisor: <a href="https://med.umn.edu/bio/rui-zhang">Prof. Rui Zhang</a>, <a href="https://ruizhang.umn.edu/">Zhang Research Group</a>.</span>
+    </li>
+    <li><strong>2018–2021:</strong> M.Eng. in Electrical Engineering, <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>.</li>
+    <li><strong>2014–2018:</strong> B.Sc. in Electrical Engineering, <a href="http://en.njtu.edu.cn/">Beijing Jiaotong University</a>.</li>
+  </ul>
+</div>
+
+<!-- profile-intro-end -->
 
 <strong>Research Interests</strong>: I am passionate about machine learning, natural language processing and computer vision. I enjoy appling state-of-the-art techniques to tackle real-world problems. Through my work, I aim to develop innovative tools and solutions that empower industries and advance scientific knowledge.
 Let’s connect and explore how we can collaborate! 😊 

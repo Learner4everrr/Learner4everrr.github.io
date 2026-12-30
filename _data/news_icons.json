@@ -1,0 +1,44 @@
+[
+  {
+    "type": "award",
+    "label": "Award",
+    "keywords": ["fellowship", "recipient of", "awarded"],
+    "emoji": "🏅"
+  },
+  {
+    "type": "career",
+    "label": "Career update",
+    "keywords": ["research intern", "internship", "received the offer", "joining", "ai scientist"],
+    "emoji": "💼"
+  },
+  {
+    "type": "talk",
+    "label": "Conference or presentation",
+    "keywords": ["i attended", "oral presentation", "poster presentation"],
+    "emoji": "🎤"
+  },
+  {
+    "type": "review",
+    "label": "Reviewer service",
+    "keywords": ["reviewer", "program committee"],
+    "emoji": "🔍"
+  },
+  {
+    "type": "website",
+    "label": "Website update",
+    "keywords": ["personal webpage", "personal website"],
+    "emoji": "🌱"
+  },
+  {
+    "type": "paper",
+    "label": "Paper or publication",
+    "keywords": ["paper", "preprint", "pre-print", "published", "letter to the editor"],
+    "emoji": "📝"
+  },
+  {
+    "type": "news",
+    "label": "News update",
+    "keywords": [],
+    "emoji": "✨"
+  }
+]
